@@ -1,15 +1,3 @@
----
-title: MindSentinel
-emoji: 🧠
-colorFrom: indigo
-colorTo: cyan
-sdk: gradio
-sdk_version: 4.0.0
-app_file: app.py
-pinned: true
-license: mit
----
-
 # 🧠 MindSentinel
 
 > **Proactive Multi-Agent AI System for Early Mental Health Deterioration Detection**
